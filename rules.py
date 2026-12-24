@@ -22,7 +22,6 @@ def person_share(items_sar: int, delivery_sar: int, people: int) -> float:
 
 def order_status(total_sar: int) -> str:
     """Return 'on_hold' below 100 SAR; otherwise return 'ready'."""
-    # BUG: compares the SAR amount to the minimum number of people (2).
     if total_sar < MIN_ORDER_SAR:
         return "on_hold"
     return "ready"
