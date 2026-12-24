@@ -15,3 +15,19 @@ Group Order Split helps friends and family place a shared online-store order whi
 1. Create your own branch from the latest `main` branch and make your change there.
 2. Commit the change with a clear message, then open a pull request to `main` using the repository template.
 3. Ask a teammate to review and approve the pull request before it is merged; never merge your own pull request.
+
+## Team
+
+- **Shikah Alruhiman** — Product Owner and QA Tester — GitHub: [@v7qx00](https://github.com/v7qx00)
+- **Aleen Alenazi** — Software Developer and QA Engineer — GitHub: [@alenazialeen99](https://github.com/alenazialeen99)
+
+The workbook specifies four students per team. This project currently has two members, so teacher approval for a two-person team must be confirmed before submission.
+
+## Tests
+
+Install the test dependency and run the test suite:
+
+```bash
+python -m pip install -r requirements.txt
+python -m pytest -v
+```
