@@ -1,29 +1,33 @@
 # Group Order Split
 
-## Scenario B — Group Order
+## About
 
-Group Order Split models an online store group order shared by friends or family.
+Group Order Split helps friends and family place a shared online-store order while following the 2–6 participant limit and the 100 SAR minimum.
 
-### Rules
-- A new group order must have **2 to 6 participants**.
-- The order total must be at least **100 SAR**.
-- Delivery cost is shared equally between participants.
-- If someone leaves and the remaining order total falls below **100 SAR**, the order is placed **on hold**.
+## How to use it
 
-### Project files
-- `rules.py` — core group-order rules.
-- `test_rules.py` — four boundary test cases (TC1–TC4).
+1. Start a group order and make sure there are 2 to 6 participants.
+2. Add the items and check that the order total is at least 100 SAR; the delivery cost is shared equally.
+3. If someone leaves and the remaining total falls below 100 SAR, the order status becomes "on_hold"; otherwise, it is "ready".
 
-### Run the tests
-Install pytest, then run:
+## How to add a change
+
+1. Create your own branch from the latest `main` branch and make your change there.
+2. Commit the change with a clear message, then open a pull request to `main` using the repository template.
+3. Ask a teammate to review and approve the pull request before it is merged; never merge your own pull request.
+
+## Team
+
+- **Shikah Alruhiman** — Product Owner and QA Tester — GitHub: [@v7qx00](https://github.com/v7qx00)
+- **Aleen Alenazi** — Software Developer and QA Engineer — GitHub: [@alenazialeen99](https://github.com/alenazialeen99)
+
+The workbook specifies four students per team. This project currently has two members, so teacher approval for a two-person team must be confirmed before submission.
+
+## Tests
+
+Install the test dependency and run the test suite:
 
 ```bash
 python -m pip install -r requirements.txt
 python -m pytest -v
 ```
-
-### Team
-- **Shikah Alruhiman** — GitHub: [@v7qx00](https://github.com/v7qx00)
-- **Aleen Alenazi** — GitHub: [@alenazialeen99](https://github.com/alenazialeen99)
-
-This is currently a two-person team. The assignment workbook specifies four students per team, so teacher approval for a two-person team must be confirmed before submission.
