@@ -19,7 +19,7 @@ Group Order Split helps friends and family place a shared online-store order whi
 ## Team
 
 - **Shikah Alruhiman** — Product Owner and QA Tester — GitHub: [@v7qx00](https://github.com/v7qx00)
-- **Aleen Alenazi** — Software Developer and QA Engineer — GitHub: [@alenazialeen99](https://github.com/alenazialeen99)
+- **Aleen Alenazi** — Software Developer and QA Engineer — GitHub: [@alenazialeen99-tech](https://github.com/alenazialeen99-tech)
 
 The workbook specifies four students per team. This project currently has two members, so teacher approval for a two-person team must be confirmed before submission.
 
